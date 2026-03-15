@@ -1,5 +1,5 @@
 document.getElementById("save").addEventListener("click", () => {
-  const exercise = document.getElementById("exercise").value;
+  const exercise = document.getElementById("exerciseSelect").value;
   const weight = document.getElementById("weight").value;
   const reps = document.getElementById("reps").value;
   const sets = document.getElementById("sets").value;
