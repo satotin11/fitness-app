@@ -10,28 +10,25 @@
   <h1>筋トレ記録</h1>
 
   <h2>記録追加</h2>
-  <select id="exerciseSelect">
-    <option disabled selected>種目を選択</option>
-    <option value="ベンチプレス">ベンチプレス</option>
-    <option value="スクワット">スクワット</option>
-    <option value="デッドリフト">デッドリフト</option>
-  </select>
-
-  <br></br>
-
-  <div class="inputform">
-    <div class="exercise_add_row">
-      <input id="exerciseInput" placeholder="追加したい種目を入力">
-      <button id="exercise_add_button">種目を追加</button>
+  <div class="training_add">
+    <div class="exercise_add">
+      <input id="exercise_add_input" placeholder="追加したい種目を入力">
+      <button id="exercise_add_button">追加</button>
     </div>
 
-    <input id="weight" type="number" placeholder="重量（kg）">
-    <input id="reps" type="number" placeholder="回数">
-    <input id="sets" type="number" placeholder="セット数">
-    <button id="save">保存</button>
+    <div class="inputform">
+      <select id="exerciseSelect">
+        <option disabled selected>種目を選択</option>
+        <option value="ベンチプレス">ベンチプレス</option>
+        <option value="スクワット">スクワット</option>
+        <option value="デッドリフト">デッドリフト</option>
+      </select>
+      <input id="weight" type="number" placeholder="重量（kg）">
+      <input id="reps" type="number" placeholder="回数">
+      <input id="sets" type="number" placeholder="セット数">
+      <button id="save">保存</button>
+    </div>
   </div>
-
-
 
   <h2>記録一覧</h2>
   <div id="list"></div>

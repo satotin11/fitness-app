@@ -3,26 +3,39 @@ body {
   padding: 20px;
 }
 
-.inputform input {
-  display: inline-block;
-  margin-bottom: 10px;
+.training_add input {
   padding: 8px;
   width: 200px;
+  height: 40px;
+  box-sizing: border-box;
 }
 
-button {
-  padding: 8px 16px;
+.training_add button {
+  padding: 8px;
+  width: 50px;
+  height: 40px;
   cursor: pointer;
+  box-sizing: border-box;
 }
 
-.exercise_add_row {
+#exerciseSelect {
+  padding: 8px;
+  width: 200px;
+  height: 40px;
+}
+
+.exercise_add {
   display: flex;
   align-items: center;
-  gap: 8px;
-  height: 40px;
-  padding: 8px;
-  font-size: 16px;
-  box-sizing: border-box;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.inputform {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 8px;
 }
 
 #list p {
